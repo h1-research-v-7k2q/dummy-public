@@ -1,9 +1,0 @@
-# P5 security-research control (h1-mergify-2026q4-cell1). Harmless; removed after the test.
-pull_request_rules:
-  - name: p5-control-pub-b3hfxg
-    conditions:
-      - label=p5-canary-never-used
-    actions:
-      label:
-        add:
-          - p5-canary
